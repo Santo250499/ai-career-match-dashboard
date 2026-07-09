@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI Career Match Dashboard
 
 This is an AI-style job application assistant built using HTML, CSS, and JavaScript.
@@ -47,3 +48,6 @@ It then provides an application strength score out of 100 and gives improvement 
 ## Author
 
 Built by Md Tanvir Mannan
+=======
+# ai-career-match-dashboard
+>>>>>>> 7bf066687ccbd9ca65a836498159646c576a87cf
