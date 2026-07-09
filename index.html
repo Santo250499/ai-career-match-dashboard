@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Career Match Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main class="app-container">
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div>
+        <p class="eyebrow">AI Job Application Assistant</p>
+        <h1>AI Career Match Dashboard</h1>
+        <p class="hero-text">
+          Compare your resume with a job description and get an application strength score,
+          matching skills, missing skills, and improvement advice.
+        </p>
+      </div>
+
+      <div class="hero-card">
+        <h3>Built for Australian IT Job Market</h3>
+        <p>ICT Support • Cloud Support • Microsoft 365 • Cyber Security</p>
+      </div>
+    </section>
+
+    <!-- Input Section -->
+    <section class="input-section">
+      <div class="input-card">
+        <label for="resumeText">Paste Your Resume</label>
+        <textarea id="resumeText" placeholder="Paste your resume text here..."></textarea>
+      </div>
+
+      <div class="input-card">
+        <label for="jobText">Paste Job Description</label>
+        <textarea id="jobText" placeholder="Paste the job description here..."></textarea>
+      </div>
+    </section>
+
+    <!-- Buttons -->
+    <section class="button-section">
+      <button class="primary-btn" onclick="analyseApplication()">Analyse Application</button>
+      <button class="secondary-btn" onclick="copyReport()">Copy Report</button>
+      <button class="danger-btn" onclick="resetForm()">Reset</button>
+    </section>
+
+    <!-- Dashboard Result -->
+    <section id="resultBox" class="result-section hidden">
+
+      <div class="score-card">
+        <p>Application Strength</p>
+        <h2 id="scoreValue">0/100</h2>
+        <span id="statusBadge">Waiting</span>
+      </div>
+
+      <div class="dashboard-grid">
+
+        <div class="report-card">
+          <h3>Best Matching Skills</h3>
+          <ul id="matchingSkills"></ul>
+        </div>
+
+        <div class="report-card">
+          <h3>Missing Skills</h3>
+          <ul id="missingSkills"></ul>
+        </div>
+
+        <div class="report-card">
+          <h3>Resume Weakness</h3>
+          <p id="resumeWeakness"></p>
+        </div>
+
+        <div class="report-card">
+          <h3>Recommended Job Titles</h3>
+          <ul id="jobTitles"></ul>
+        </div>
+
+        <div class="report-card full-width">
+          <h3>3-Step Improvement Plan</h3>
+          <ol id="improvementPlan"></ol>
+        </div>
+
+        <div class="report-card full-width">
+          <h3>Final Report</h3>
+          <p id="finalReport"></p>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
